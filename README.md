@@ -2,150 +2,90 @@
 
 A general marketing skill for any business — strategy, content, campaigns, and measurement.
 
-Use this skill to plan and improve marketing for a product, service, local business, online store, creator, nonprofit, or professional practice. It is intentionally business-agnostic: start from the customer's problem, prove value clearly, and measure what happens.
+`marketing-pro` helps an AI assistant plan and improve marketing for a product, service, local business, online store, creator, nonprofit, or professional practice. It covers audience and positioning, offers, content, social/email/search/partnership/ad campaigns, landing-page copy, launches, retention, referrals, and campaign measurement.
 
-## What this skill helps with
+It is intentionally business-agnostic and contains no private pricing, internal scripts, or customer data.
 
-- Defining the target audience, positioning, and core message
-- Turning features into clear customer benefits
-- Planning content, social media, email, search, partnerships, and ads
-- Building simple campaigns with a goal, audience, offer, and call to action
-- Improving landing pages, profiles, and product or service descriptions
-- Creating a repeatable content calendar
-- Measuring results and deciding what to keep, change, or stop
+## Install
+
+### With the skills CLI
+
+```bash
+npx skills add senanayaka2006/marketing-pro-skill
+```
+
+Select the `marketing-pro` skill if prompted, and choose the agent(s) you want to install it for.
+
+### Manual copy
+
+Clone the repository and copy the skill folder into your agent's skills directory:
+
+```bash
+git clone https://github.com/senanayaka2006/marketing-pro-skill.git
+cp -r marketing-pro-skill/skills/marketing-pro ~/.claude/skills/marketing-pro
+```
+
+For a project-local Claude Code install, copy it to `.claude/skills/marketing-pro` inside the project instead:
+
+```bash
+mkdir -p .claude/skills
+cp -r marketing-pro-skill/skills/marketing-pro .claude/skills/marketing-pro
+```
+
+For other agents that support the Agent Skills format, copy the whole `skills/marketing-pro/` folder — including its `references/` directory — into that agent's skills directory. On Windows, copy the folder with File Explorer or your preferred shell equivalent.
+
+## Usage
+
+Ask your assistant to use the skill, for example:
+
+- "Use the marketing-pro skill to define the audience and positioning for my business, then write three supporting messages with proof points."
+- "Use the marketing-pro skill to turn this offer into a two-week content plan with one call to action."
+- "Use the marketing-pro skill to audit this landing page for clarity, proof, friction, and next-step strength."
+- "Use the marketing-pro skill to plan a launch campaign with a goal, channels, assets, and a success metric."
+- "Use the marketing-pro skill to review these campaign results and propose the next single test."
+
+The skill should ask only for missing facts that materially change the answer, state assumptions, and never invent prices, reviews, results, credentials, deadlines, or availability.
+
+## Repository structure
+
+```text
+marketing-pro-skill/
+├── README.md
+├── LICENSE
+└── skills/
+    └── marketing-pro/
+        ├── SKILL.md
+        └── references/
+            ├── strategy-and-positioning.md
+            ├── content-and-campaigns.md
+            ├── measurement-and-experiments.md
+            └── templates-and-checklists.md
+```
+
+- [`skills/marketing-pro/SKILL.md`](skills/marketing-pro/SKILL.md) — the skill itself, with YAML frontmatter (`name` and `description`) and the core workflow
+- [`references/strategy-and-positioning.md`](skills/marketing-pro/references/strategy-and-positioning.md) — audience, research questions, positioning, offers, messaging
+- [`references/content-and-campaigns.md`](skills/marketing-pro/references/content-and-campaigns.md) — channels, content pillars, campaign planning, copy, landing pages
+- [`references/measurement-and-experiments.md`](skills/marketing-pro/references/measurement-and-experiments.md) — metrics, funnel diagnosis, testing, reporting
+- [`references/templates-and-checklists.md`](skills/marketing-pro/references/templates-and-checklists.md) — one-page plan, campaign brief, content calendar, audits, pre-publish checks
 
 ## Core principles
 
 1. **Start with the customer.** Name who it is for, what they want, and what is stopping them.
 2. **Be specific.** A clear promise for a defined audience beats a vague claim for everyone.
-3. **Show proof.** Use honest examples, reviews with permission, demonstrations, results, and guarantees only when they are real.
+3. **Show proof.** Use honest examples, permitted reviews, demonstrations, and real results.
 4. **Make the next step obvious.** Every asset should have one primary call to action.
-5. **Stay consistent.** Repeat the same core message in the audience's language across channels.
-6. **Measure and learn.** Decide the success metric before launching, then review and iterate.
-7. **Respect people.** No spam, deceptive claims, fake scarcity, or use of personal data without a lawful basis and consent where required.
-
-## Workflow
-
-### 1. Discover
-
-Answer these questions first:
-
-- What is being offered, and what outcome does it create?
-- Who is it for — and who is it not for?
-- What problem, desire, or occasion triggers a purchase or enquiry?
-- What alternatives does the customer consider?
-- What proof, experience, or difference supports the claim?
-- What constraints apply: budget, time, location, language, season, and capacity?
-
-### 2. Position
-
-Write a one-sentence positioning statement:
-
-> For [audience] who [need or problem], [business] provides [offer] that [main benefit], unlike [alternative] because [credible difference].
-
-Then write three supporting messages, each backed by a fact, example, or demonstration.
-
-### 3. Choose channels
-
-Pick channels where the intended audience already pays attention. Start with one or two channels you can sustain well before adding more. Common options include search, social media, email, messaging with consent, local listings, partnerships, events, referrals, and paid advertising.
-
-For each channel, define:
-
-- Audience and intent
-- Content format and posting rhythm
-- Primary call to action
-- Owner and review date
-
-### 4. Create content
-
-Use a balanced mix:
-
-- **Teach:** answer common questions and remove confusion
-- **Show:** demonstrate the product, process, people, or result
-- **Prove:** share permitted testimonials, case notes, and before/after evidence where appropriate
-- **Invite:** make a clear offer with who it is for and what happens next
-- **Connect:** tell the story, values, and behind-the-scenes of the business
-
-Write headlines that name the audience, problem, or outcome. Keep language plain, accessible, and in the customer's own words.
-
-### 5. Run a campaign
-
-A simple campaign brief:
-
-| Field | Decision |
-| --- | --- |
-| Goal | Awareness, enquiries, sales, bookings, sign-ups, or retention |
-| Audience | The specific group this is for |
-| Message | The main promise and proof |
-| Offer | What the customer gets and any real deadline or limit |
-| Channels | Where it will appear |
-| Call to action | The single next step |
-| Landing point | Page, profile, form, phone, or shop where action happens |
-| Metric | The number that will judge success |
-| Review date | When results will be checked |
-
-### 6. Convert
-
-Check that the landing point answers, quickly and visibly:
-
-- What is this and who is it for?
-- Why should I trust it?
-- What do I get, and what happens next?
-- How do I start, book, buy, or contact you?
-- What are the key terms, timing, location, and availability?
-
-Remove friction: clear buttons, short forms, working links, mobile-friendly pages, and prompt follow-up.
-
-### 7. Measure and improve
-
-Track a small set of numbers that match the goal, such as reach, clicks, enquiries, conversion rate, sales, repeat purchases, and cost per result. Compare against your own previous period, note what changed, and run one improvement at a time where practical.
-
-After each campaign, record:
-
-- What we expected
-- What happened
-- What we learned
-- What we will keep, change, or stop
-
-## Quick checklists
-
-### Before publishing
-
-- [ ] Audience and goal are clear
-- [ ] Headline states a benefit, problem, or outcome
-- [ ] Claims are accurate and supportable
-- [ ] One clear call to action
-- [ ] Links, contact details, dates, and availability are correct
-- [ ] Text is readable, captioned or described where needed, and works on mobile
-- [ ] Any customer content is used with permission
-
-### Weekly rhythm
-
-- Review enquiries, sales, and top-performing content
-- Reply to comments and messages promptly
-- Publish or schedule the next useful pieces of content
-- Ask satisfied customers for reviews or referrals, without pressure
-- Note one experiment for the coming week
-
-## Example prompts
-
-- "Define the audience and positioning for this business, then write three supporting messages with proof points."
-- "Turn this offer into a two-week content plan with one call to action."
-- "Rewrite this page so a first-time visitor understands who it is for, the benefit, the proof, and the next step within 30 seconds."
-- "Review these campaign results, identify the strongest and weakest steps, and propose the next single test."
+5. **Stay consistent.** Repeat the core message in the audience's language across channels.
+6. **Measure and learn.** Define the success metric before launching, then keep, change, or stop based on evidence.
+7. **Respect people.** No spam, deceptive claims, fake scarcity, or misuse of personal data.
 
 ## Guardrails
 
-- Do not invent reviews, results, credentials, prices, deadlines, or availability.
-- Do not copy another business's content, branding, or customer data.
-- Follow advertising, privacy, consumer-protection, and platform rules that apply to your location and industry.
-- Adapt examples, language, currency, and cultural references to the actual audience.
+- Do not invent reviews, results, credentials, prices, deadlines, scarcity, or availability.
+- Use customer names, images, reviews, and stories only with permission.
+- Follow advertising, privacy, consumer-protection, accessibility, and platform rules for your location and industry.
+- Adapt language, currency, examples, and cultural references to the actual audience.
 - Keep private business information, customer data, and internal pricing or scripts out of public materials.
 
-## Getting started
+## License
 
-1. Complete the discovery questions.
-2. Write the positioning sentence.
-3. Choose one audience, one offer, and one or two channels.
-4. Publish useful content consistently for a defined period.
-5. Measure, learn, and improve one step at a time.
+[MIT](LICENSE)
