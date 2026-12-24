@@ -6,6 +6,10 @@ A general marketing skill for any business — strategy, content, campaigns, and
 
 It is intentionally business-agnostic and contains no private pricing, internal scripts, or customer data.
 
+## Premium
+
+This repo is the free version. Marketing Pro Premium ($19) includes playbooks, templates, and a calculator. [Get the Premium version on Agensi](https://www.agensi.io/users/pathum-nimsara).
+
 ## Install
 
 ### With the skills CLI
